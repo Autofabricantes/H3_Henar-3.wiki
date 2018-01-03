@@ -16,8 +16,8 @@ It's aim is to be part of the first functional Henar#3 Prototype.
 * Connection of up to 01x H3_MIDIController_Rev_3_PZBoard (Through J_PZBoard).
 ### Symbol
 This element can be identified in documentation through the following symbol:
-![H3_MIDIController_Rev_3_MainBoard_Symbol]()
 
+![](https://raw.githubusercontent.com/Autofabricantes/Henar-3/master/02_Elements/H3_MIDIController_Rev_3_MainBoard/00_Documentation/H3_MIDIController_Rev_3_MainBoard_2DRender_0.png)
 
 
 
