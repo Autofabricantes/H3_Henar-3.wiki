@@ -5,15 +5,16 @@ This sections covers a description for each of the elements that have been devel
 ***
 
 ## H3_MIDIController_Rev_3_MainBoard
-The H3_MIDIController_Rev_3_MainBoard is the main control board of the H3_MIDIController_Rev_3. It covers the following responsibilites:
-* Control of the whole controller through the Arduino Leonardo Microcontroller.
-* Management of the HMI Elements and MIDI Messages (forwarded to the MIDI Executer) through the Arduino Leonardo Microcontroller.
-* Power supply input and power regulation of the whole MIDI Controller (Through J_PW).
-* Connection of up to 32x H3_SWPad_Rev_1, Rev_2, Rev_3 (Through J_SW[00:31]).
-* Connection of up to 01x H3_MIDIController_Rev_3_PZBoard (Through J_PZBoard).
-* Connection of up to 01x MIDI Jack (Through J_MIDI). This feature has not yet been tested.
+The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MIDIController_Rev_3_. It covers the following responsibilites:
+* Control of the whole controller through the _Arduino Leonardo_ Microcontroller.
+* Management of the HMI Elements and MIDI Messages (forwarded to the MIDI Executer) through the _Arduino Leonardo_ Microcontroller.
+* Power supply input and power regulation of the whole MIDI Controller (Through **_J_PW_**).
+* Connection of up to 32x _H3_SWPad_Rev_1, Rev_2, Rev_3_ (Through **_J_SW[00:31]_**).
+* Connection of up to 01x _H3_MIDIController_Rev_3_PZBoard_ (Through **_J_PZBoard_**).
+* Connection of up to 01x **_MIDI Jack_** (Through **_J_MIDI_**). This feature has not yet been tested.
 It's aim is to be part of the first functional Henar#3 Prototype.
-* Connection of up to 01x H3_MIDIController_Rev_3_PZBoard (Through J_PZBoard).
+* Connection of up to 01x _**H3_MIDIController_Rev_3**__PZBoard (Through **_J_PZBoard_**).
+
 ### Symbol
 This element can be identified in documentation through the following symbol:
 
