@@ -14,17 +14,23 @@ The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MID
 * Connection of up to 01x **_MIDI Jack_** (Through **_J_MIDI_**). This feature has not yet been tested.
 It's aim is to be part of the first functional Henar#3 Prototype.
 * Connection of up to 01x _**H3_MIDIController_Rev_3**__PZBoard (Through **_J_PZBoard_**).
-### Change Log
-The main changes of this revision H3_MIDIController_Rev_3_MainBoard compared to H3_MIDIController_Rev_2_Mainboard are:
-* 
 
+### Change Log
+The main changes of this revision H3_MIDIController_Rev_3_MainBoard compared to previous versions:
+* _H3_MIDIController_Rev_3_MainBoard_ includes the SWPad connections (it merges _H3_MIDIController_Rev_2_MainBoard_ and _H3_MIDIController_Rev_2_SWBoard_).
+* _H3_MIDIController_Rev_3_MainBoard_ is designed and prepared to be manufactured at factory (It contains serigraphy and vias under component footprints).
+
+### Detected Problems or Improvements
+The detected problems and improvements detected for this element are:
+* Power Supply Problem (TODO)
+
+### Bill of Materials BOM
+A detailled BOM can be found in the Element files, this is a simplified text summary:
+[HERE THE BOM]
 
 ### Symbol
 This element can be identified in documentation through the following symbol:
-
-![](https://raw.githubusercontent.com/Autofabricantes/Henar-3/master/02_Elements/H3_MIDIController_Rev_3_MainBoard/00_Documentation/H3_MIDIController_Rev_3_MainBoard_2DRender_0.png)
-
-
+[HERE AN IMAGE OF THE SYMBOL]
 
 ***
 
