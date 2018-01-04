@@ -15,7 +15,7 @@ Each Element is describeb following a fixed structure. If one Element does not a
 
 ## H3_MIDIController_Rev_3_MainBoard
 ### General Description
-The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MIDIController_Rev_3_. It covers the following responsibilites:
+The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MIDIController_Rev_3_. It covers the following functions:
 * Control of the whole controller through the _Arduino Leonardo_ Microcontroller.
 * Management of the HMI Elements and MIDI Messages (forwarded to the MIDI Executer) through the _Arduino Leonardo_ Microcontroller.
 * Power supply input and power regulation of the whole MIDI Controller (Through **_J_PW_**).
@@ -46,5 +46,24 @@ This element can be identified in documentation through the following symbol:
 
 ***
 
-# H3_SWPad_Small_Rev_3
-The H3_SWPad_Small_Rev_3 is one of the main and most attractive elements of the Henar#3. It consist on a digital button with RGB LED illumination.
+## NEW ELEMENT TEMPLATE
+### General Description
+The NEW ELEMENTis the main control board of the NEW ELEMENT. It covers the following functions:
+
+### Change Log
+The main changes of this version of this element compared to the previous versions are:
+
+### Detected Problems or Improvements
+The detected problems and improvements detected for this element are:
+
+### Bill of Materials BOM
+A detailled BOM can be found in the Element files, this is a simplified text summary:
+
+[HERE THE BOM]
+
+### Symbol
+This element can be identified in documentation through the following symbol:
+
+[HERE AN IMAGE OF THE SYMBOL]
+
+***
