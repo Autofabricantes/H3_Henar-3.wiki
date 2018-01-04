@@ -4,12 +4,12 @@ This sections covers a description for each of the elements that have been devel
 
 Each Element is describeb following a fixed structure. If one Element does not apply for one of the regarded fields, this field appears empty.
 
-**General Description: **Contains a summary of the Element characteristics, purpose and task within the system.
-**Change Log:** Contains a simple description of the changes towards the previous versions of the element (if any).
-**Detected Problem os Improvement:** Contains a list and description of any problems or improvements detected, and their fix (if any).
-**Bill of Materials:** Contains a simplified version of the BOM (Bill of Materials), regardless most have a formal one in their Element folder in the repository.
-**Symbol:** Contains a renderized symbol of the Element, in order to identify it in diagrams or schematic representations.
-**Mechanical Information:** Contains a description of the most relevant mechanical aspects of the Element.
+* **General Description:** Contains a summary of the Element characteristics, purpose and task within the system.
+* **Change Log:** Contains a simple description of the changes towards the previous versions of the element (if any).
+* **Detected Problem os Improvement:** Contains a list and description of any problems or improvements detected, and their fix (if any).
+* **Bill of Materials:** Contains a simplified version of the BOM (Bill of Materials), regardless most have a formal one in their Element folder in the repository.
+* **Symbol:** Contains a renderized symbol of the Element, in order to identify it in diagrams or schematic representations.
+* **Mechanical Information:** Contains a description of the most relevant mechanical aspects of the Element.
 
 ***
 
