@@ -14,6 +14,10 @@ The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MID
 * Connection of up to 01x **_MIDI Jack_** (Through **_J_MIDI_**). This feature has not yet been tested.
 It's aim is to be part of the first functional Henar#3 Prototype.
 * Connection of up to 01x _**H3_MIDIController_Rev_3**__PZBoard (Through **_J_PZBoard_**).
+### Change Log
+The main changes of this revision H3_MIDIController_Rev_3_MainBoard compared to H3_MIDIController_Rev_2_Mainboard are:
+* 
+
 
 ### Symbol
 This element can be identified in documentation through the following symbol:
