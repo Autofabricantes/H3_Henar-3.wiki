@@ -16,7 +16,7 @@ It's aim is to be part of the first functional Henar#3 Prototype.
 * Connection of up to 01x _H3_MIDIController_Rev_3_PZBoard_ (Through **_J_PZBoard_**).
 
 ### Change Log
-The main changes of this revision H3_MIDIController_Rev_3_MainBoard compared to previous versions:
+The main changes of this version of this element compared to the previous versions are:
 * _H3_MIDIController_Rev_3_MainBoard_ includes the SWPad connections (it merges _H3_MIDIController_Rev_2_MainBoard_ and _H3_MIDIController_Rev_2_SWBoard_).
 * _H3_MIDIController_Rev_3_MainBoard_ is designed and prepared to be manufactured at factory (It contains serigraphy and vias under component footprints).
 
