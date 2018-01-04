@@ -2,7 +2,7 @@
 
 This sections covers a description for each of the elements that have been developped for the **_Henar#3_** project (both final prototype and intermediate versions). This elements can be _HW_, _SW_ or _Mechanical_. The references used in this Wiki match the present files in the _GitHub_ repository.
 
-Each Element is describeb following a fixed structure. If one Element does not apply for one of the regarded fields, this field appears empty.
+Each element is describeb following a fixed structure. If one element does not apply for one of the regarded fields, this field appears empty.
 
 * **General Description:** Contains a summary of the Element characteristics, purpose and task within the system.
 * **Change Log:** Contains a simple description of the changes towards the previous versions of the element (if any).
@@ -10,6 +10,8 @@ Each Element is describeb following a fixed structure. If one Element does not a
 * **Bill of Materials:** Contains a simplified version of the BOM (Bill of Materials), regardless most have a formal one in their Element folder in the repository.
 * **Symbol:** Contains a renderized symbol of the Element, in order to identify it in diagrams or schematic representations.
 * **Mechanical Information:** Contains a description of the most relevant mechanical aspects of the Element.
+
+If necessary, an elemente may add more fields or subfields, but it is unlikely.
 
 ***
 
@@ -23,7 +25,8 @@ The _H3_MIDIController_Rev_3_MainBoard_ is the main control board of the _H3_MID
 * Connection of up to 01x _H3_MIDIController_Rev_3_PZBoard_ (Through **_J_PZBoard_**).
 * Connection of up to 01x **_MIDI Jack_** (Through **_J_MIDI_**). This feature has not yet been tested.
 It's aim is to be part of the first functional Henar#3 Prototype.
-* Connection of up to 01x _H3_MIDIController_Rev_3_PZBoard_ (Through **_J_PZBoard_**).
+
+To summarize with, the _H3_MIDIController_Rev_3_MainBoard_ is the brain and main board of the MIDIController.
 
 ### Change Log
 The main changes of this version of this element compared to the previous versions are:
@@ -33,6 +36,35 @@ The main changes of this version of this element compared to the previous versio
 ### Detected Problems or Improvements
 The detected problems and improvements detected for this element are:
 #### Power Supply Problem (TODO)
+
+### Bill of Materials BOM
+A detailled BOM can be found in the Element files, this is a simplified text summary:
+
+[HERE THE BOM]
+
+### Symbol
+This element can be identified in documentation through the following symbol:
+
+[HERE AN IMAGE OF THE SYMBOL]
+
+***
+
+## H3_MIDIController_Rev_3_PZBoard
+### General Description
+The H3_MIDIController_Rev_3_PZBoard is a pheripheric board of the H3_MIDIController_Rev_3. It covers the following functions:
+* Connection of up to 08x _H3_PZPad_Rev_1, Rev_2 (Through **_J_PZ[00:07]_**).
+* Connection of up to 08x _H3_POTPad_Rev_1, Rev_2 (Through **_J_POT[00:07]_**).
+* Connection of up to 01x _H3_MIDIController_Rev_3_MainBoard_ (Through **_J_PZBoard_**).
+
+To summarize with, the _H3_MIDIController_Rev_3_PZBoard_ is an auxiliary board for the _H3_MIDIController_Rev_3_MainBoard_ used to distirbute connection both in an electrical and physical way.
+
+### Change Log
+The main changes of this version of this element compared to the previous versions are:
+* _H3_MIDIController_Rev_3_PZBoard_ is designed and prepared to be manufactured at factory (It contains serigraphy and vias under component footprints).
+
+### Detected Problems or Improvements
+The detected problems and improvements detected for this element are:
+* _C_PZ[00:07]_ do not seem necessary, a further study on the piezoelectric use of PZPad should be conducted.
 
 ### Bill of Materials BOM
 A detailled BOM can be found in the Element files, this is a simplified text summary:
