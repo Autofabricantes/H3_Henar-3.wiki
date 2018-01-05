@@ -28,6 +28,8 @@ It's aim is to be part of the first functional Henar#3 Prototype.
 
 To summarize with, the _H3_MIDIController_Rev_3_MainBoard_ is the brain and main board of the MIDIController.
 
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDIController_Rev_3_MainBoard/00_Documentation/H3_MIDIController_Rev_3_MainBoard_2DRender.png?raw=true)
+
 ### Change Log
 The main changes of this version of this element compared to the previous versions are:
 * _H3_MIDIController_Rev_3_MainBoard_ includes the SWPad connections (it merges _H3_MIDIController_Rev_2_MainBoard_ and _H3_MIDIController_Rev_2_SWBoard_).
@@ -58,6 +60,8 @@ The H3_MIDIController_Rev_3_PZBoard is a pheripheric board of the H3_MIDIControl
 
 To summarize with, the _H3_MIDIController_Rev_3_PZBoard_ is an auxiliary board for the _H3_MIDIController_Rev_3_MainBoard_ used to distirbute connection both in an electrical and physical way.
 
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDIController_Rev_3_PZBoard/00_Documentation/H3_MIDIController_Rev_3_PZBoard_2DRender.png?raw=true)
+
 ### Change Log
 The main changes of this version of this element compared to the previous versions are:
 * _H3_MIDIController_Rev_3_PZBoard_ is designed and prepared to be manufactured at factory (It contains serigraphy and vias under component footprints).
@@ -74,7 +78,7 @@ A detailled BOM can be found in the Element files, this is a simplified text sum
 ### Symbol
 This element can be identified in documentation through the following symbol:
 
-[HERE AN IMAGE OF THE SYMBOL]
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDIController_Rev_3_PZBoard/00_Documentation/H3_MIDIController_Rev_3_PZBoard_Symbol.png?raw=true)
 
 ***
 
