@@ -45,7 +45,7 @@ A detailled BOM can be found in the Element files, this is a simplified text sum
 ### Symbol
 This element can be identified in documentation through the following symbol:
 
-[HERE AN IMAGE OF THE SYMBOL]
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDIController_Rev_3_MainBoard/00_Documentation/H3_MIDIController_Rev_3_MainBoard_Symbol.png?raw=true)
 
 ***
 
