@@ -2,7 +2,7 @@
 
 This sections covers a description for each of the elements that have been developped for the **_Henar#3_** project (both final prototype and intermediate versions). This elements can be _HW_, _SW_ or _Mechanical_. The references used in this Wiki match the present files in the _GitHub_ repository.
 
-Each element is describeb following a fixed structure. If one element does not apply for one of the regarded fields, this field appears empty.
+Each element is described following a fixed structure. If one element does not apply for one of the regarded fields, this field appears empty.
 
 * **General Description:** Contains a summary of the Element characteristics, purpose and task within the system.
 * **Change Log:** Contains a simple description of the changes towards the previous versions of the element (if any).
@@ -79,6 +79,43 @@ A detailled BOM can be found in the Element files, this is a simplified text sum
 This element can be identified in documentation through the following symbol:
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDIController_Rev_3_PZBoard/00_Documentation/H3_MIDIController_Rev_3_PZBoard_Symbol.png?raw=true)
+
+***
+
+## H3_MIDISmallController_Rev_1
+### General Description
+The H3_MIDISmallController_Rev_1 is a independent board from the **_Henar#3_** project. It covers the following functions:
+
+* Control of the whole controller through the _Arduino Leonardo_ Microcontroller.
+* Management of the HMI Elements and MIDI Messages (forwarded to the MIDI Executer) through the _Arduino Leonardo_ Microcontroller.
+* Connection of up to 08x _H3_PZPad_Rev_1, Rev_2 (Through **_J_PZ[00:07]_**).
+* Connection of up to 04x _H3_POTPad_Rev_1, Rev_2 (Through **_J_POT[00:03]_**).
+* Connection of up to 04x _H3_SWPad_Rev_1, Rev_2, Rev_3 (Through **_J_SW[00:03]_**).
+* Connection of up to 01x _Neopixel Stripe_ (Through **_J_LED_**).
+* Power supply input and power regulation of the whole MIDI Controller (Through **_J_PW_**).
+* Connection of up to 01x **_MIDI Jack_** (Through **_J_MIDI_**). This feature has not yet been tested.
+
+To summarize with, the _H3_MIDISmallController_Rev_1_ is an autonomous board from the **_Henar#3_** project whose aim is to provide with a training platform and the possiblity to design and build a reduced version of the main instrument (portable and cheaper).
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDISmallController_Rev_1/00_Documentation/H3_MIDISmallController_Rev_1_2DRender.png?raw=true)
+
+### Change Log
+This is the first version of this board, therefore no _Change Log_ is avalaible.
+
+### Detected Problems or Improvements
+The detected problems and improvements detected for this element are:
+
+### Bill of Materials BOM
+A detailled BOM can be found in the Element files, this is a simplified text summary:
+
+[HERE THE BOM]
+
+### Symbol
+This element can be identified in documentation through the following symbol:
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_MIDISmallController_Rev_1/00_Documentation/H3_MIDISmallController_Rev_1_Symbol.png?raw=true)
+
+***
 
 ***
 
