@@ -117,6 +117,46 @@ This element can be identified in documentation through the following symbol:
 
 ***
 
+## H3_SWPad_Small_Rev_3
+### General Description
+The _H3_SWPad_Small_Rev_3_ is the main HMI element of the _H3_MIDIController_Rev_3_. It has the following characteristics:
+* RGB LED Backlight
+* Configurable Swicth size and form.
+* Logic Tactile Switch
+* Connection of up to 01x _H3_SWPad_Wire_ (Through **_J_MAIN_**).
+
+The common structure of a _H3_SWPad_Small_Rev_3_ is shown in the following diagram with the mechanical parts:
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_Diagram_A.png?raw=true)
+
+The electronic board of the device is named the same way as the full assembled element, because it is the common part in any configuration of the _H3_SWPad_Small_Rev_3_:
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_Board_2DRender.png?raw=true)
+
+### Change Log
+The main changes of this version of this element compared to the previous versions are:
+* _H3_SWPad_Small_Rev_3_ is designed and prepared to be manufactured at factory (It contains serigraphy and vias under component footprints).
+* The distance between the Tactile Switch (SW[00:03]) is fixed, allowing any position of the mechanical part of the switch.
+
+### Detected Problems or Improvements
+This element is considered optimal, therefore no further improvements are needed to perfom the aimed functionality.
+
+### Bill of Materials BOM
+A detailled BOM can be found in the Element files, this is a simplified text summary:
+
+[HERE THE BOM]
+
+### Symbol
+This element can be identified in documentation through the following symbol:
+
+**Fully assembled:**
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_A_Symbol.png?raw=true)
+
+**Electronic Board:**
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_Board_Symbol.png?raw=true)
+
 ***
 
 ## NEW ELEMENT TEMPLATE
