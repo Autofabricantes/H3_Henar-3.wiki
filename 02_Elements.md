@@ -149,11 +149,11 @@ A detailled BOM can be found in the Element files, this is a simplified text sum
 ### Symbol
 This element can be identified in documentation through the following symbol:
 
-**Fully assembled:**
+#### Fully assembled:
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_A_Symbol.png?raw=true)
 
-**Electronic Board:**
+#### Electronic Board:
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/02_Elements/H3_SWPad_Small_Rev_3/00_Documentation/H3_SWPad_Small_Rev_3_Board_Symbol.png?raw=true)
 
