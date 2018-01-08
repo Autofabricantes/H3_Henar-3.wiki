@@ -1,4 +1,4 @@
-Hi! Welcome to the **_Henar#3 Wiki_**, please read carefully this welcome page that describes the full content of the Wiki.
+Hi! Welcome to the **_Henar#3 Wiki_**, please read carefully this welcome page that describes the full content of the _Wiki_.
 
 # Project Scope
 The **_Henar#3_** is a _Open Source_ MIDI percurssion instrument designed to perform live. Its main characteristics are:
@@ -10,7 +10,7 @@ The **_Henar#3_** is a _Open Source_ MIDI percurssion instrument designed to per
 # History and Collaborators
 The **_Henar#3_** is part of a longer project started by the **_Celeo Proyectos_** and **_Un Instrumento para Henar_** in ASK FOR START DATE. Its initial objective is to build a proper adapted instrument for Henar, a woman from Cuenca (Spain) that plays in an orchestra.
 
-Apart from the instrument (which has two previos versions which will be described later) the project aims to build up a platform for the community of developpers, users and enthusiasts to work toguether towards new ways to socialize with music and make it accesible for everyone. This is achieved not only though the development of the instrument itself but also through the creation of didactic materials and the organization of events such as **_DiverS+S 2017_** (http://www.diversos.eu/), where various projects were presented and put in common, in order to create links and create an active net.
+Apart from the instrument (which has two previos versions which will be described later) the project aims to build up a platform for the community of developpers, users and enthusiasts to work toguether towards new ways to socialize with music and make it accesible for everyone. This is achieved not only though the development of the instrument itself but also through the creation of didactic materials and the organization of events such as **_DiverS+S 2017_** (http://www.diversos.eu/), where various projects were presented and put in common, in order to create links and an active net.
 
 The collaborators of this project are:
 ## Celeo Proyectos
@@ -22,6 +22,28 @@ The collaborators of this project are:
 * Myoelectric Hand Prothesis for children.
 * 3D printed hand prosthesis for children (both experimental like SuperGizz and standard).
 * **_Henar#3_** instrument (The one this Wiki covers).
-### Website: [AQUI LINK A FB]
-### Contact: [AQUI EL MAIL]
+### Website: [HERE FB LINK]
+### Contact: [HERE MAIL]
+
+# About the previous Henar (Henar#1, Henar#2)
+The Un instrumento para Henar project has already developped two previous versions of the instruments.
+
+## Henar#1: [HERE LINK]
+## Henar#2: [HERE LINK]
+
+The **_Henar#3_**improvement objetives are:
+* Increase System flexibility.
+* Easier Assembly and manufacturing.
+* Easier MIDI configuration.
+* Improved ergonomy.
+
+# Scope of the Wiki
+This _Wiki_ aims to concentrate all the knowledge of the project. This covers:
+* Global description of the project and its subsystems.
+* Description of all the files in the repository.
+* Description of all the elements and their evolution.
+* **Assembly Guide** of all the elements (HW, SW, Mechanical).
+* Tutorials and other didactic material.
+
+
 
