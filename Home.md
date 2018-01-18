@@ -20,8 +20,11 @@ The collaborators of this project are:
 ## Autofabricantes
 **_Autofabricantes_** in an association based in _Medialab-Prado_, Madrid. It develops several _Open Source_ technological solutions in the medical and accesibility field. It's main development lines right now are:
 * Myoelectric Hand Prothesis for children.
-* 3D printed hand prosthesis for children (both experimental like SuperGizz and standard).
+* 3D printed hand prosthesis for children (both experimental like __SuperGizz__ and standard).
 * **_Henar#3_** instrument (The one this Wiki covers).
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/00_General/00_Logos/Logo_Autofabricantes.png?raw=true)
+
 ### Website: [HERE FB LINK]
 ### Contact: [HERE MAIL]
 
