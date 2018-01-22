@@ -1,69 +1,77 @@
-
 01: System Overview
-This section covers the system overview, both the main system and the different subsystems. The elements referred in this sections are described in detailled (interface, dimensions, etc) in the __**02_Elements**__ section of this __Wiki__.
+This section covers the system overview, both the main system and the different subsystems. The elements referred in this sections are described in detailled (interface, dimensions, etc) in the _**02_Elements**_ section of this _Wiki_.
 
 # Project Requirements
-The requirements of the Henar#3 have not been written in a technical way, they are more similar to guidelines due to the project scope and collaborators. This way the design process is more open.
+The requirements of the _**Henar#3**__ have not been written in a technical way, they are more similar to guidelines due to the project scope and collaborators. This way the design process is more open.
 
-* The __**Henar#3**__ must be fully open source, licensed with a **CC BY-SA 3.0 License**.
+* The _**Henar#3**_ must be fully open source, licensed with a **CC BY-SA 3.0 License**.
 The main requirements of the system, roughly stablished during the first project meetings are the following:
-* The __**Henar#3**__ must be an autonomous, plug&play instrument that can be used both for practice (average equipment and sound quality) and to perform in concerts (professional equipment and sound quality).
-* The __**Henar#3**__ must be easy to replicate, therefore easy to find materials and tools must are required
-* The __**Henar#3**__ must be easy to configure, in order to facilitate the customization of its performancefor a variety of users.
-* The __**Henar#3**__ must be easy to use, in order for the final user to set it up and play without any help.
-* The __**Henar#3**__ must have a control panel appearance similar to the described in: LINK DE WIKI
-* The __**Henar#3**__ must be an expressive instrument.
-* The __**Henar#3**__ must support drum sensibility, in order to be a reliable percussion instrument, if needed.
-* The __**Henar#3**__ must be ergonomic, light and easy to transport.
-* The __**Henar#3**__ must have proper documentation.
+* The _**Henar#3**_ must be an autonomous, plug&play instrument that can be used both for practice (average equipment and sound quality) and to perform in concerts (professional equipment and sound quality).
+* The _**Henar#3**_ must be easy to replicate, therefore easy to find materials and tools must are required
+* The _**Henar#3**_ must be easy to configure, in order to facilitate the customization of its performancefor a variety of users.
+* The _**Henar#3**_ must be easy to use, in order for the final user to set it up and play without any help.
+* The _**Henar#3**_ must have a control panel appearance similar to the described in: LINK DE WIKI
+* The _**Henar#3**_ must be an expressive instrument.
+* The _**Henar#3**_ must support drum sensibility, in order to be a reliable percussion instrument, if needed.
+* The _**Henar#3**_ must be ergonomic, light and easy to transport.
+* The _**Henar#3**_ must have proper documentation.
 
-There is no __Requirement Test Plan__, the fullfilment of the requirements will be analysed at the end by the final user and the project team.
+There is no _Requirement Test Plan_, the fullfilment of the requirements will be analysed at the end by the final user and the project team.
 
 # System
-## __**Henar#3**__ Revision 1 (__**H3_Rev_1**__)
-The __**H3_Rev_1**__ is the full system from which the different element (HW and SW) configurations are being developped. As the prototype has not yet been built, this preliminary configuration may change.
+## _**Henar#3**_ Revision 1 (_**H3_Rev_1**_)
+The _**H3_Rev_1**_ is the full system from which the different element (HW and SW) configurations are being developped. As the prototype has not yet been built, this preliminary configuration may change.
 
-The system is built on the following subsystem elements (Described in detaill in the __Subsystem__ section) :
-* __**H3_MIDIController**__: The __H3_MIDIController__ is the __Human Machine Interface__ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (__H3_SWPad, H3_PZPad, H3_POTPad__). It creates the __Serial MIDI__ messages and sends it to the __H3_MIDIAudioGenerator__. Its interfaces are:
-* * __USB Serial Con (Arduino Leonardo Main USBCon)__: This connection provides a link to the MIDI executer as well as the __Arduino Leonardo__ power source (5V).
-* * __Power Input Con__: This connection provides the system with a power source capable of handling the RGB LED consumption (12V).
-* __**H3_MIDIAudioGenerator**__: The __H3_MIDIAudioGenerator__ is the device (HW,SW) responsible of turning the __Serial MIDI__ messages sent by the __H3_MIDIController__ and outputting an audio signal. The HW is inteded to be a commercial device (such as an __RPI, BeagleBoard__, etc) with custom SW. Its interfaces are:
-* * __USB Serial Con__: This connection provides a __Serial Com__ link with the __H3_MIDIController__ as weel as outputting a 5V supply.
-* * __Power Input Con__: This connection provides the system with a power source (5-12V).
-* * __Sound Output Con__: This connection outputs the sound signal generated by the H3_MIDIAudioGenerator.
-* __**H3_AudioAmplifier**__: The __H3_AudioAmplifier__ is the device (HW) responsible of amplifying the audio signal generated by the __H3_MIDIAudioGenerator__. It is intended to be a commercial device. Its interfaces are:
-* * __Sound Input Con__: This connection inputs the sound signal generated by the __H3_MIDIAudioGenerator__.
-* * __Sound Output Con__: This connection outputs the sound amplified signal to the __H3_AudioMonitor__ and __H3_AudioOutputCon__.
-* * __Volume Knob Con__: This connection provides the system with volume regulation. It is oriented to be used only during setups, as the __H3_MIDIController__ has it's own volumen control trough its HMI.
-* * __Power Input Con__: This connection provides the system with a power source (5-12V).
-* __**H3_AudioMonitor**__: The H3_AudioMonitor is the speaker or speakers subsystem responsible of playing the audio signal.It is intended to be a commercial device. Its interface is:
-* * __Sound Input Con__: This connection inputs the sound signal generated by the H3_MIDIAudioAmplifier.
-* __**H3_AudioOutputCon**__: The __H3_AudioOutputCon__ is an __Audio Jack__ connector responsible of allowing the audio signal to be connected to pheripheric spaker systems. It is intended to be a commercial device. Its interface is:
-* * __Sound Input Con__: This connection inputs the sound signal generated by the __H3_MIDIAudioAmplifier__.
-* __**H3_PowerSupply**__: The __H3_PowerSupply__ is the device (HW) or combination of devices (HW) responsible of distributin DC power supplies for all of the other elements of the system. It is intended to be a commercial device. Its interface is:
-* * __AC Input Con__: This connection inputs the 220V 50Hz power from a European standarized power plug.
-* * __DC 12V Output Con__: This connection outputs a 12V DC power signal.
-* * __DC 5V Output Con__: This connection outputs a 5V DC power signal.
+The system is built on the following subsystem elements (Described in detaill in the _Subsystem_ section) :
+* _**H3_MIDIController**_: The _H3_MIDIController_ is the _Human Machine Interface_ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (_H3_SWPad, H3_PZPad, H3_POTPad_). It creates the _Serial MIDI_ messages and sends it to the _H3_MIDIAudioGenerator_. Its interfaces are:
+* * _USB Serial Con (Arduino Leonardo Main USBCon)_: This connection provides a link to the MIDI executer as well as the _Arduino Leonardo_ power source (5V).
+* * _Power Input Con_: This connection provides the system with a power source capable of handling the RGB LED consumption (12V).
+* _**H3_MIDIAudioGenerator**_: The _H3_MIDIAudioGenerator_ is the device (HW,SW) responsible of turning the _Serial MIDI_ messages sent by the _H3_MIDIController_ and outputting an audio signal. The HW is inteded to be a commercial device (such as an _RPI, BeagleBoard_, etc) with custom SW. Its interfaces are:
+* * _USB Serial Con_: This connection provides a _Serial Com_ link with the _H3_MIDIController_ as weel as outputting a 5V supply.
+* * _Power Input Con_: This connection provides the system with a power source (5-12V).
+* * _Sound Output Con_: This connection outputs the sound signal generated by the H3_MIDIAudioGenerator.
+* _**H3_AudioAmplifier**_: The _H3_AudioAmplifier_ is the device (HW) responsible of amplifying the audio signal generated by the _H3_MIDIAudioGenerator_. It is intended to be a commercial device. Its interfaces are:
+* * _Sound Input Con_: This connection inputs the sound signal generated by the _H3_MIDIAudioGenerator_.
+* * _Sound Output Con_: This connection outputs the sound amplified signal to the _H3_AudioMonitor_ and _H3_AudioOutputCon_.
+* * _Volume Knob Con_: This connection provides the system with volume regulation. It is oriented to be used only during setups, as the _H3_MIDIController_ has it's own volumen control trough its HMI.
+* * _Power Input Con_: This connection provides the system with a power source (5-12V).
+* _**H3_AudioMonitor**_: The _H3_AudioMonitor_ is the speaker or speakers subsystem responsible of playing the audio signal.It is intended to be a commercial device. Its interface is:
+* * _Sound Input Con_: This connection inputs the sound signal generated by the H3_MIDIAudioAmplifier.
+* _**H3_AudioOutputCon**_: The _H3_AudioOutputCon_ is an _Audio Jack_ connector responsible of allowing the audio signal to be connected to pheripheric spaker systems. It is intended to be a commercial device. Its interface is:
+* * _Sound Input Con_: This connection inputs the sound signal generated by the _H3_MIDIAudioAmplifier_.
+* _**H3_PowerSupply**_: The _H3_PowerSupply_ is the device (HW) or combination of devices (HW) responsible of distributin DC power supplies for all of the other elements of the system. It is intended to be a commercial device. Its interface is:
+* * _AC Input Con_: This connection inputs the 220V 50Hz power from a European standarized power plug.
+* * _DC 12V Output Con_: This connection outputs a 12V DC power signal.
+* * _DC 5V Output Con_: This connection outputs a 5V DC power signal.
 
 [HERE THE FULL SYSTEM DIAGRAM]
 
 # Subsystems
-This section covers the different subsystems of the __**Henar#3**__ and their evolution (if any).
+This section covers the different subsystems of the _**Henar#3**_ and their evolution (if any).
 ## H3_MIDIController
-The __**H3_MIDIController**__ is the __Human Machine Interface__ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (__H3_SWPad, H3_PZPad, H3_POTPad__). It creates the __Serial MIDI__ messages and sends it to the __H3_MIDIAudioGenerator__.
+The _**H3_MIDIController**_ is the _Human Machine Interface_ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (_H3_SWPad, H3_PZPad, H3_POTPad_). It creates the _Serial MIDI_ messages and sends it to the _H3_MIDIAudioGenerator_.
 ### H3_MIDIController_Rev_1
-The __**H3_MIDIController_Rev_1**__ is the first revision of the __H3_MIDIController__. Its main objetive is to be a very first approach to the subsystem and test the first versions of the HMI elements). It is a simple subsystem which can be fully explained it the following diagram:
+The _**H3_MIDIController_Rev_1**_ is the first revision of the _H3_MIDIController_. Its main objetive is to be a very first approach to the subsystem and test the first versions of the HMI elements). It is a simple subsystem which can be fully explained it the following diagram:
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_1_Diagram.png?raw=true)
 
 ### H3_MIDIController_Rev_2
-The __**H3_MIDIController_Rev_2**__ is the second revision of the __H3_MIDIController__. The main differences with the previous revision (__H3_MIDIController_Rev_1__) are:
+The _**H3_MIDIController_Rev_2**_ is the second revision of the _H3_MIDIController_. The main differences with the previous revision (_H3_MIDIController_Rev_1_) are:
 * Three separate boards:
-* * __**H3_MIDIController_Rev_3_MainBoard**__: Controls the blablabla.
-* * __**H3_MIDIController_Rev_3_PZBoard**__: Controls the blublublu.
-* * __**H3_MIDIController_Rev_3_SWBoard*__: Controls de bliblibli.
+* * _**H3_MIDIController_Rev_3_MainBoard**_: Controls the blablabla.
+* * _**H3_MIDIController_Rev_3_PZBoard**_: Controls the blublublu.
+* * _**H3_MIDIController_Rev_3_SWBoard**_: Controls de bliblibli.
+* Dedicated _Power Input Con_ for _H3_SWPad_ LEDs supply.
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_2_Diagram.png?raw=true)
 
+### H3_MIDIController_Rev_3
+The _**H3_MIDIController_Rev_3**_ is the third revision of the _H3_MIDIController_. The main differences with the previous revision (_H3_MIDIController_Rev_2_) are:
+* Two separate boards:
+* * _**H3_MIDIController_Rev_3_MainBoard**_: It merges the functionalities of former _H3_MIDIController_Rev_2_MainBoard_ and _H3_MIDIController_Rev_2_SWBoard_. This has been done in order to simplify the system and to avoid large power connections through wires. Its interfaces are:
+* * * _Power Input Con_: This connection provides the system with a power source (5-12V).
+* * *_Sound Output Con_: This connection outputs the sound signal generated by the H3_MIDIAudioGenerator.
+* * _**H3_MIDIController_Rev_3_PZBoard**_: Controls 8x _H3_PZPad_ and 8x _H3_POTPad_ through a _16to1Mux_. 
+* * _H3_Wire_PZBoard Con_:This connection allow communication and power supply from the _H3_MIDIController_Rev_3_MainBoard_.
 
-
+![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_3_Diagram.png?raw=true)
