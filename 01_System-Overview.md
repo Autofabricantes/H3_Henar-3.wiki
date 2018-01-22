@@ -1,8 +1,6 @@
-# 01: System Overview
-
 This section covers the system overview, both the main system and the different subsystems. The elements referred in this sections are described in detailled (interface, dimensions, etc) in the _**02_Elements**_ section of this _Wiki_.
 
-**Content:**
+## **Content:**
 
 * [Project Requirements](https://github.com/Autofabricantes/Henar-3/wiki/01_System-Overview#project-requirements)
 * [System](https://github.com/Autofabricantes/Henar-3/wiki/01_System-Overview/_edit#system)
@@ -11,8 +9,6 @@ This section covers the system overview, both the main system and the different 
    * [H3_MIDIController_Rev_1](https://github.com/Autofabricantes/Henar-3/wiki/01_System-Overview/_edit#h3_midicontroller_rev_1)
    * [H3_MIDIController_Rev_2](https://github.com/Autofabricantes/Henar-3/wiki/01_System-Overview/_edit#h3_midicontroller_rev_2)
    * [H3_MIDIController_Rev_3](https://github.com/Autofabricantes/Henar-3/wiki/01_System-Overview/_edit#h3_midicontroller_rev_3)
-
-***
 
 ***
 
