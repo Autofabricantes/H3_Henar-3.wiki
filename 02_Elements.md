@@ -1,6 +1,13 @@
-# 02_Elements
-
 This sections covers a description for each of the elements that have been developped for the **_Henar#3_** project (both final prototype and intermediate versions). This elements can be _HW_, _SW_ or _Mechanical_. The references used in this Wiki match the present files in the _GitHub_ repository.
+
+## **Content:**
+
+* [H3_MIDIController_Rev_3_MainBoard](https://github.com/Autofabricantes/Henar-3/wiki/02_Elements/_edit#h3_midicontroller_rev_3_mainboard)
+* [H3_MIDIController_Rev_3_PZBoard](https://github.com/Autofabricantes/Henar-3/wiki/02_Elements/_edit#h3_midicontroller_rev_3_pzboard)
+* [H3_MIDISmallController_Rev_1](https://github.com/Autofabricantes/Henar-3/wiki/02_Elements/_edit#h3_midismallcontroller_rev_1)
+* [H3_SWPad_Small_Rev_3](https://github.com/Autofabricantes/Henar-3/wiki/02_Elements/_edit#h3_swpad_small_rev_3)
+
+***
 
 Each element is described following a fixed structure. If one element does not apply for one of the regarded fields, this field appears empty.
 
