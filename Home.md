@@ -8,9 +8,9 @@ The **_Henar#3_** is a _Open Source_ MIDI percurssion instrument designed to per
 * **Pheriperic Flexibility:** Besides being a _Plug&Play_ device, the **_Henar#3_** allows its connection with other sound devices such as speakers and alternative MIDI devices.
 
 # History and Collaborators
-The **_Henar#3_** is part of a longer project started by the **_Celeo Proyectos_** and **_Un Instrumento para Henar_** in ASK FOR START DATE. Its initial objective is to build a proper adapted instrument for Henar, a woman from Cuenca (Spain) that plays in an orchestra.
+The **_Henar#3_** is part of a longer project started by the **_Celeo Proyectos_** and **_Un Instrumento para Henar_** in 2015. Its initial objective is to build a proper adapted instrument for Henar, a woman from Cuenca (Spain) that plays in an orchestra.
 
-Apart from the instrument (which has two previos versions which will be described later) the project aims to build up a platform for the community of developpers, users and enthusiasts to work toguether towards new ways to socialize with music and make it accesible for everyone. This is achieved not only though the development of the instrument itself but also through the creation of didactic materials and the organization of events such as **_DiverS+S 2017_** (http://www.diversos.eu/), where various projects were presented and put in common, in order to create links and an active net.
+Apart from the instrument (which has two previous versions which will be described later) the project aims to build up a platform for the community of developpers, users and enthusiasts to work toguether towards new ways to socialize with music and make it accesible for everyone. This is achieved not only though the development of the instrument itself but also through the creation of didactic materials and the organization of events such as **_DiverS+S 2017_** (http://www.diversos.eu/), where various projects were presented and put in common, in order to create links and an active net.
 
 The collaborators of this project are:
 ## Celeo Proyectos
