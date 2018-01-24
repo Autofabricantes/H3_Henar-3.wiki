@@ -62,22 +62,30 @@ This section covers the different subsystems of the _**Henar#3**_ and their evol
 ## H3_MIDIController
 The _**H3_MIDIController**_ is the _Human Machine Interface_ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (_H3_SWPad, H3_PZPad, H3_POTPad_). It creates the _Serial MIDI_ messages and sends it to the _H3_MIDIAudioGenerator_.
 ### H3_MIDIController_Rev_1
-The _**H3_MIDIController_Rev_1**_ is the first revision of the _H3_MIDIController_. Its main objetive is to be a very first approach to the subsystem and test the first versions of the HMI elements). It is a simple subsystem which can be fully explained it the following diagram:
+The _**H3_MIDIController_Rev_1**_ is the first revision of the _H3_MIDIController_.
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_1_Diagram.png?raw=true)
 
+Its main objetive is to be a very first approach to the subsystem and test the first versions of the HMI elements). It is a simple subsystem which can be fully explained it the following diagram:
+
 ### H3_MIDIController_Rev_2
-The _**H3_MIDIController_Rev_2**_ is the second revision of the _H3_MIDIController_. The main differences with the previous revision (_H3_MIDIController_Rev_1_) are:
+The _**H3_MIDIController_Rev_2**_ is the second revision of the _H3_MIDIController_.
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_2_Diagram.png?raw=true)
+
+The main differences with the previous revision (_H3_MIDIController_Rev_1_) are:
 * Three separate boards:
    * _**H3_MIDIController_Rev_3_MainBoard**_: Controls the blablabla.
    * _**H3_MIDIController_Rev_3_PZBoard**_: Controls the blublublu.
    * _**H3_MIDIController_Rev_3_SWBoard**_: Controls de bliblibli.
 * Dedicated _Power Input Con_ for _H3_SWPad_ LEDs supply.
 
-![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_2_Diagram.png?raw=true)
-
 ### H3_MIDIController_Rev_3
-The _**H3_MIDIController_Rev_3**_ is the third revision of the _H3_MIDIController_. The main differences with the previous revision (_H3_MIDIController_Rev_2_) are:
+The _**H3_MIDIController_Rev_3**_ is the third revision of the _H3_MIDIController_.
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_3_Diagram.png?raw=true)
+
+The main differences with the previous revision (_H3_MIDIController_Rev_2_) are:
 * Two separate boards:
    * _**H3_MIDIController_Rev_3_MainBoard**_: It merges the functionalities of former _H3_MIDIController_Rev_2_MainBoard_ and _H3_MIDIController_Rev_2_SWBoard_. This has been done in order to simplify the system and to avoid large power connections through wires. Its interfaces are:
       * _Power Input Con_: This connection provides the system with a power source (5-12V).
@@ -85,4 +93,9 @@ The _**H3_MIDIController_Rev_3**_ is the third revision of the _H3_MIDIControlle
       * _**H3_MIDIController_Rev_3_PZBoard**_: Controls 8x _H3_PZPad_ and 8x _H3_POTPad_ through a _16to1Mux_. 
    * _H3_Wire_PZBoard Con_:This connection allow communication and power supply from the _H3_MIDIController_Rev_3_MainBoard_.
 
-![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDIController_Rev_3_Diagram.png?raw=true)
+### H3_MIDISmallController_Rev_1
+The _**H3_MIDISmallController_Rev_1**_ is the first revision of a _Spin-off_ of the _H3_MIDIController_.
+
+![H3_MIDISmallController_Rev_1_Diagram](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_MIDISmallController_Rev_1_Diagram.png?raw=true)
+
+Its main objetive is to be a compact and reduced version of the _H3_MIDIController_ aimed to train developpers and to build small custom versions of the instrument:
