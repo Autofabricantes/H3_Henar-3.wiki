@@ -33,6 +33,8 @@ There is no _Requirement Test Plan_, the fullfilment of the requirements will be
 ## Henar#3 Revision 1 (H3_Rev_1)
 The _**H3_Rev_1**_ is the full system from which the different element (HW and SW) configurations are being developped. As the prototype has not yet been built, this preliminary configuration may change.
 
+![](https://github.com/Autofabricantes/Henar-3/blob/master/01_Documentation/H3_System_Rev_1_Diagram.png?raw=true)
+
 The system is built on the following subsystem elements (Described in detaill in the _Subsystem_ section) :
 * _**H3_MIDIController**_: The _H3_MIDIController_ is the _Human Machine Interface_ (HMI) of the system. It covers the HMI Buttons, Pads and Knobs (_H3_SWPad, H3_PZPad, H3_POTPad_). It creates the _Serial MIDI_ messages and sends it to the _H3_MIDIAudioGenerator_. Its interfaces are:
    * _USB Serial Con (Arduino Leonardo Main USBCon)_: This connection provides a link to the MIDI executer as well as the _Arduino Leonardo_ power source (5V).
