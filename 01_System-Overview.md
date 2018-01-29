@@ -57,8 +57,6 @@ The system is built on the following subsystem elements (Described in detaill in
    * _DC 12V Output Con_: This connection outputs a 12V DC power signal.
    * _DC 5V Output Con_: This connection outputs a 5V DC power signal.
 
-[HERE THE FULL SYSTEM DIAGRAM]
-
 # Subsystems
 This section covers the different subsystems of the _**Henar#3**_ and their evolution (if any).
 ## H3_MIDIController
