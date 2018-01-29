@@ -34,8 +34,21 @@ The collaborators of this project are:
 
 ![](https://github.com/Autofabricantes/Henar-3/blob/master/00_General/00_Logos/Logo_Autofabricantes.png?raw=true)
 
-### Website: [HERE FB LINK]
+### Website: www.autofabricantes.org
 ### Contact: [HERE MAIL]
+
+## Autofabricantes
+_**Escuela de Oficios Electrosonoros**_ (in eng. _**School for Electrosonic Crafts**_) is an artistic and educational project that works to make electronic music (or music made with technology in general) accesible to everyone. 
+
+*  Elaborate a feministic (or better just... diverse) history of electronic music.
+*  Develop pedagogical tools for teaching electronic music in schools.
+*  Research about accessibility of electronic music.
+
+![](https://github.com/Autofabricantes/Henar-3/blob/master/00_General/00_Logos/Logo_EscuelaOficiosElectrosonoros.png?raw=true)
+
+### Website: www.oficioselectrosonoros.org
+### Contact: gurrupibaby@gmail.com
+
 
 # About the previous Henar (Henar#1, Henar#2)
 The Un instrumento para Henar project has already developped two previous versions of the instruments.
